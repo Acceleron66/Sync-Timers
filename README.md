@@ -1,4 +1,4 @@
-# Citrus-Time
+# Sync Timers
 A basic timer app using tkinter windows
 
 # fixes
