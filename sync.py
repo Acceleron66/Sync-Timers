@@ -5,11 +5,11 @@ import tkinter.messagebox as box
 import tkinter.font as tkFont
 
 window = Tk()
-label = Label(window, text = 'Citrus Time')
+label = Label(window, text = 'Sync Timers')
 label.pack(padx = 200, pady = 10)
 ver = Label(window, text = 'Ver. 1.5.3')
 ver.pack(padx = 200, pady = 10)
-window.title('Citrus Time')
+window.title('Sync Timers')
 
 
 custom_font = tkFont.Font(family='Arial', size = 25)
